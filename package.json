@@ -1,0 +1,31 @@
+{
+  "name": "the-boiled-one-phenomenon",
+  "version": "1.0.0",
+  "author": {
+    "name": "Aedan Maki",
+    "email": "aedanmaki@gmail.com"
+  },
+  "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview"
+    },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aedanmaki/The-Boiled-One-Phenomenon.git"
+  },
+  "keywords": [],
+  "license": "UNLICENSED",
+  "type": "module",
+  "main": "./src/index.ts",
+  "module": "./src/index.ts",
+  "bugs": {
+    "url": "https://github.com/aedanmaki/The-Boiled-One-Phenomenon/issues"
+  },
+  "homepage": "https://github.com/aedanmaki/The-Boiled-One-Phenomenon#readme",
+  "dependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}
